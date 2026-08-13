@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+body {
+  background-color: #0d1117;
+  background-image: radial-gradient(#1f2937 1px, transparent 1px);
+  background-size: 16px 16px;
+  color: #fff;
+  font-family: 'Courier New', Courier, monospace;
+  overflow-x: hidden;
+}
+
+/* Smooth Scrolling Marquee for Header */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: 200%;
+  animation: marquee 12s linear infinite;
+}
+
+/* Cassette Reel Spinner */
+@keyframes spin-reel {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin-reel {
+  animation: spin-reel 4s linear infinite;
+}
+
+/* Equalizer Bars */
+@keyframes eq-bounce {
+  0%, 100% { height: 15%; }
+  50% { height: 95%; }
+}
+
+.eq-bar-1 { animation: eq-bounce 0.6s ease-in-out infinite; }
+.eq-bar-2 { animation: eq-bounce 0.8s ease-in-out infinite 0.2s; }
+.eq-bar-3 { animation: eq-bounce 0.5s ease-in-out infinite 0.1s; }
+.eq-bar-4 { animation: eq-bounce 0.7s ease-in-out infinite 0.3s; }
+
+/* Brutalist Shadows */
+.brutal-shadow { box-shadow: 5px 5px 0px #000; }
+.brutal-shadow-yellow { box-shadow: 5px 5px 0px #FFE600; }
+.brutal-shadow-green { box-shadow: 5px 5px 0px #00D06C; }
